@@ -6,17 +6,9 @@ __pycache__/
 .DS_Store
 
 data/raw_midi/
-
 data/processed/
-data/processed/
-
-outputs/models/
+data/train_test_split/
 
 outputs/models/
 *.pt
 *.pth
-*.pth
-
-outputs/generated_midis/*.mid
-outputs/generated_midis/*.mid
-outputs/generated_midis/*.midi
